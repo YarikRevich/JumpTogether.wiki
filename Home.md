@@ -1,7 +1,6 @@
 # Overview
 
 * [Theme and Setting](#theme-and-setting)
-* [Concept](#concept)
 * [Game structure](#game-structure)
 * [Specification](#specification)
 * [Roadmap](#roadmap)
