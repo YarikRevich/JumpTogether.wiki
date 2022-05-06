@@ -25,6 +25,7 @@ Apocalipsis is here. Doctor Brain created special time machine, which started to
 [MainMenu, Options, About]:
 * Text: (191, 54, 0, 255)
 * Background: (47, 47, 47, 255)
+* FocusedBackgrouned: (24, 28, 58, 255)
 
 # Input interfaces
 
