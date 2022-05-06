@@ -1,12 +1,11 @@
-This is a documentation, which can be used both by users or developers for open-source 
-
 # Overview
 
 * [Theme and Setting](#theme-and-setting)
-* [Concept](#Concept)
-* [Game structure](#GameStructure)
-* [Specification](#Specification)
-* [Roadmap](#Roadmap)
+* [Concept](#concept)
+* [Game structure](#game-structure)
+* [Specification](#specification)
+* [Roadmap](#roadmap)
+* [Input interfaces](#input-interfaces)
 
 # Theme and Setting
 
@@ -27,6 +26,11 @@ Apocalipsis is here. Doctor Brain created special time machine, which started to
 [MainMenu, Options, About]:
 * Text: (191, 54, 0, 255)
 * Background: (47, 47, 47, 255)
+
+# Input interfaces
+
+* Keyboard, Mouse
+* Gamepad
 
  
 
