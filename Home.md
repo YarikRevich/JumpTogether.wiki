@@ -23,7 +23,7 @@ Apocalipsis is here. Doctor Brain created special time machine, which started to
 ### Colors
 
 [MainMenu, Options, About]:
-* Text: (191, 54, 0, 255)
+* Text, Progress Bar Filler: (191, 54, 0, 255)
 * FocusedBackgrouned: (47, 47, 47, 255)
 * Background: (24, 28, 58, 255)
 
