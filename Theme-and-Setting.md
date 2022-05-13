@@ -1,5 +1,3 @@
-# Theme and Setting
-
 ## Theme
 
 2D multiplayer only survival game. Players are fighting on different locations with a huge variaty of weapons. 
