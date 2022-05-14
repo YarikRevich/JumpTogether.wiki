@@ -1,4 +1,4 @@
-### Colors
+## Colors
 
 * Text: 
     * `rgba(191, 54, 0, 255)`
@@ -12,12 +12,12 @@
 * Background: 
     * `rgba(24, 28, 58, 255)`
 
-### Input interfaces
+## Input interfaces
 
 * Keyboard, Mouse
 * Gamepad
 
-### Available screen resolutions
+## Available screen resolutions
 
 * 1280x720
 * 1600x900
