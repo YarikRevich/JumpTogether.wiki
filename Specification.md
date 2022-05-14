@@ -10,7 +10,7 @@
 * FocusedBackground: 
     * `rgba(47, 47, 47, 255)`
 * Background: 
-    * `rgba(24, 28, 58, 255)`
+    * `rgba(43, 52, 115, 255)`
 
 ## Input interfaces
 
