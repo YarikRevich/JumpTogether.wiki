@@ -1,7 +1,13 @@
 ### Colors
 
-- ![#bf3600](https://via.placeholder.com/15/bf3600/000000?text=+) `#bf3600`
-
-* Text, Progress Bar Filler: (191, 54, 0, 255)
-* FocusedBackgrouned: (47, 47, 47, 255)
-* Background: (24, 28, 58, 255)
+* Text: 
+    * `rgba(191, 54, 0, 255)`
+    * `rgba(191, 164, 12, 255)`
+* Progress Bar
+    * `rgba(191, 54, 0, 255)`
+* Shadow:
+    * `rgba(0, 0, 0, 255)`
+* FocusedBackground: 
+    * `rgba(47, 47, 47, 255)`
+* Background: 
+    * `rgba(24, 28, 58, 255)`
