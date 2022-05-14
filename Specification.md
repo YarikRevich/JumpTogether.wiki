@@ -11,3 +11,15 @@
     * `rgba(47, 47, 47, 255)`
 * Background: 
     * `rgba(24, 28, 58, 255)`
+
+### Input interfaces
+
+* Keyboard, Mouse
+* Gamepad
+
+### Available screen resolutions
+
+* 1280x720
+* 1600x900
+* 1920x1080
+
