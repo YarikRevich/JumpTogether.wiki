@@ -1,3 +1,3 @@
-* [] Main menu 
-* [] Options menu
-* [] Debug information bar
+* [ ] Main menu 
+* [ ] Options menu
+* [ ] Debug information bar
